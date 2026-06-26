@@ -1,0 +1,117 @@
+/* ===========================================
+   Sidebar
+=========================================== */
+
+.sidebar{
+
+    background:#161922;
+
+    border-right:1px solid #242735;
+
+    padding:30px 22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#9b5cff;
+
+    margin-bottom:45px;
+
+}
+
+.logo i{
+
+    font-size:28px;
+
+}
+
+/* ========================== */
+
+nav{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.nav-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    width:100%;
+
+    padding:15px 18px;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#c8c8d3;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.nav-btn i{
+
+    width:22px;
+
+    font-size:18px;
+
+}
+
+/* Hover */
+
+.nav-btn:hover{
+
+    background:#23273a;
+
+    color:white;
+
+    transform:translateX(5px);
+
+}
+
+/* Active */
+
+.nav-btn.active{
+
+    background:#8b5cf6;
+
+    color:white;
+
+    box-shadow:0 0 20px rgba(139,92,246,.35);
+
+}

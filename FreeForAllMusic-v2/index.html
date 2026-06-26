@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreeForAllMusic</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/player.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= Sidebar ================= -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-music"></i>
+                <span>FreeForAllMusic</span>
+            </div>
+
+            <nav>
+
+                <button class="nav-btn active">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </button>
+
+                <button class="nav-btn">
+                    <i class="fa-solid fa-fire"></i>
+                    Trending
+                </button>
+
+                <button class="nav-btn">
+                    <i class="fa-solid fa-heart"></i>
+                    Favorites
+                </button>
+
+                <button class="nav-btn">
+                    <i class="fa-solid fa-clock"></i>
+                    Recently Played
+                </button>
+
+                <button class="nav-btn">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </button>
+
+            </nav>
+
+        </aside>
+
+        <!-- ================= Main ================= -->
+
+        <main class="main">
+
+            <header>
+
+                <h1>Discover Music</h1>
+
+                <div class="search">
+
+                    <input
+                        type="text"
+                        id="searchBox"
+                        placeholder="Search songs, artists or albums...">
+
+                    <button id="searchBtn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+
+            </header>
+
+            <section>
+
+                <h2>Results</h2>
+
+                <div id="results" class="song-grid">
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- ================= Bottom Player ================= -->
+
+    <footer class="player">
+
+        <div class="left">
+
+            <img
+                id="cover"
+                src="assets/default-cover.jpg"
+                alt="Cover">
+
+            <div>
+
+                <h3 id="songTitle">
+                    Nothing Playing
+                </h3>
+
+                <p id="artist">
+                    Search a song to begin
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="center">
+
+            <div class="controls">
+
+                <button id="shuffle">
+                    <i class="fa-solid fa-shuffle"></i>
+                </button>
+
+                <button id="prev">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+
+                <button id="playPause">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button id="next">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+
+                <button id="repeat">
+                    <i class="fa-solid fa-repeat"></i>
+                </button>
+
+            </div>
+
+            <div class="progress-container">
+
+                <span id="currentTime">
+                    0:00
+                </span>
+
+                <input
+                    id="progress"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="0">
+
+                <span id="duration">
+                    0:00
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="right">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input
+                id="volume"
+                type="range"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+    </footer>
+
+    <!-- Hidden YouTube Player -->
+    <div id="player"></div>
+
+    <!-- JavaScript -->
+    <script src="js/storage.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/player.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+/* ===========================================
+   Song Cards
+=========================================== */
+
+.song-card{
+
+    background:#191c27;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border:1px solid transparent;
+
+}
+
+.song-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#8b5cf6;
+
+    box-shadow:0 15px 35px rgba(139,92,246,.25);
+
+}
+
+.song-card img{
+
+    width:100%;
+
+    aspect-ratio:1;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+.song-info{
+
+    padding:16px;
+
+}
+
+.song-info h3{
+
+    font-size:17px;
+
+    margin-bottom:8px;
+
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+
+}
+
+.song-info p{
+
+    color:#9ca3af;
+
+    font-size:14px;
+
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+
+}
+
+.card-buttons{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin-top:15px;
+
+}
+
+.favBtn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#262b3d;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.favBtn:hover{
+
+    background:#8b5cf6;
+
+    transform:scale(1.1);
+
+}
+
+.favBtn i{
+
+    font-size:17px;
+
+}
